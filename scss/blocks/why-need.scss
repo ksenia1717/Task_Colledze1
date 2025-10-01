@@ -1,0 +1,88 @@
+.why-need{
+    margin-top: 155px;
+    margin-bottom: 197px;
+}
+
+.heading{
+    position: relative;
+    &::before{
+            content: '';
+            position: absolute;
+            width: 705px;
+            height: 86px;
+            background-color: $gray;
+            left: -150px;
+            top: -165px;
+            clip-path: polygon(0 89%, 100% 0, 100% 100%, 0% 100%);
+            transform: rotate(1deg);
+    }
+    &::after{
+            content: '';
+            position: absolute;
+            z-index: -1;
+            width: 1944px;
+            height: 207px;
+            background-color: $red;
+            left: -480px;
+            top: -90px;
+            clip-path: polygon(0 0, 100% 15%, 100% 100%, 0% 100%);
+    }
+
+    h2{
+        @include text(700, 40px, $white);
+        position: relative;
+        margin-bottom: 152px;
+
+        &::after{
+            content: '';
+            position: absolute;
+            width: 94px;
+            height: 22px;
+            background: url('/assets/patterns/zigzag.svg') no-repeat;
+            left: 600px;
+            bottom: -50px;
+        }
+
+            &::before{
+            content: '';
+            position: absolute;
+            width: 349px;
+            height: 116px;
+            background: url('/assets/patterns/metroLogo.svg') no-repeat;
+            right: -250px;
+            bottom: -50px;
+        }
+    }
+
+}
+
+.advantages-block{
+    width: 100%;
+    height: 763px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+
+    &__item{
+        width: 370px;
+        height: 370px;
+        border: 3px solid $gray;
+        padding: 24px;
+        box-sizing: border-box;
+        transition: border 0.2s;
+    }
+
+    &__item:hover{
+            border: 3px solid $yellow;
+    }
+
+    img{
+        margin: 0 auto;
+        padding-bottom: 23px;
+    }
+
+    h3{
+       @include text(700, 25px, $white);
+       margin-bottom: 15px ;
+    }
+}

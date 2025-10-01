@@ -1,0 +1,93 @@
+.want-to-participate{
+    background-color: $red;
+    padding-top: 54px;
+    padding-bottom: 60px;
+}
+
+
+.participate{
+
+    h2{
+        @include text(700, 40px, $white)
+    }
+
+    &__text-block{
+        margin-top: 89px;
+        width: 1172px;
+    }
+
+    &__steps{
+        display: flex;
+        align-items: center;
+        margin-bottom: 69px;
+        width: 880px;
+
+
+        img{
+            margin-right: 36px;
+        }
+
+    }
+
+}
+
+.participate__step--two{
+    margin-left: 43px;
+}
+
+.participate__step--three{
+    margin-left: 86px;
+}
+
+
+
+
+
+
+
+
+
+
+// .want-to-participate{
+//     background-color: red;
+//     height: 527px;
+//     width: 100%;
+//     padding-bottom: 40px;
+// }
+
+// .participate{
+
+//     h2{
+//         @include text(700, 40px, $white);
+//         margin-bottom: 89px;
+//     }
+
+//     &__text-block{
+//         width: 1179px;
+//     }
+
+//     &__item{
+//         display: flex;
+//         justify-content: space-between;
+//         position: relative;
+//         width: 100%;
+//         padding-bottom: 69px;
+
+//         img{
+//             position: absolute;
+//             left: -30px
+//         }
+
+//         p{
+//             @include text(500, 20px, $white);
+//         }
+
+//         .participate__step{
+//             font-weight: 700;
+//             padding-right: 41px;
+//             padding-top: 10px;
+//             // width: 90px;
+//             flex-grow: 1
+//         }
+//     }
+// } 

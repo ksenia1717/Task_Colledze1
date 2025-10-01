@@ -1,0 +1,64 @@
+.what-waiting{
+margin-bottom: 263px ;
+
+}
+
+.what-awaits-me{
+    display: flex;
+    position: relative;
+    
+
+    &::after{
+        content: '';
+        position: absolute;
+        width: 153px;
+        height: 66px;
+        background: url('/assets/patterns/cross-zigzag.svg') no-repeat;
+        left: 150px;
+        bottom: -170px;
+    }
+
+    &__text-block{
+        width: 497px;
+        height: 264px;
+    }
+
+    h2{
+        position: relative;
+        @include text(700, 40px, $white);
+        margin-bottom: 72px;
+
+        &::after{
+            content: '';
+            position: absolute;
+            width: 94px;
+            height: 22px;
+            background: url('/assets/patterns/zigzag.svg') no-repeat;
+            left: 400px;
+            bottom: 50px;
+        }
+
+        &::before{
+            content: '';
+            position: absolute;
+            width: 249px;
+            height: 242px;
+            background: url('/assets/patterns/dotes-zigzag.svg') no-repeat;
+            left: -270px;
+            bottom: -100px;
+        }
+    }
+ 
+    p{
+        @include text(500, 20px, $white);
+        margin-bottom: 25px;
+        position: relative;
+
+    }
+
+    img{
+        position: absolute;
+        right: -50px;
+        top: -60px;
+    }
+}

@@ -1,0 +1,19 @@
+@charset "UTF-8";
+
+@import 'reset';
+@import 'variables';
+@import 'fonts';
+@import 'mixins';
+@import 'core';
+
+@import 'blocks/intro-about.scss';
+@import 'blocks/for-whom.scss';
+@import 'blocks/why-need.scss';
+@import 'blocks/what-waiting.scss';
+@import 'blocks/schedule.scss';
+@import 'blocks/skills.scss';
+@import 'blocks/want-to-participate.scss';
+@import 'blocks/FAQ.scss';
+@import 'blocks/footer.scss';
+
+

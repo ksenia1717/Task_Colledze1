@@ -1,0 +1,52 @@
+.FAQ{
+    width: 100%;
+    padding-bottom: 132px;
+}
+
+.answers-to-questions{
+    position: relative;
+
+    &::after{
+        content: '';
+        position: absolute;
+        width: 437px;
+        height: 357px;
+        background: url('/assets/img/fifthImg.svg') no-repeat;
+        left: 720px;
+        bottom: 140px;
+    }
+    h2{
+        margin-top: 120px;
+        margin-bottom: 141px;
+        @include text(700, 40px, $white);
+    }
+
+    &__item{
+        position: relative;
+        padding-left: 5px;
+        display: flex;
+        justify-content: space-between;
+        width: 679px;
+        margin-bottom: 18px;
+        padding-bottom: 18px;
+        border-bottom: 3px solid #59596c;
+
+        p{
+            @include text(500, 20px, $white)
+        }
+
+        div{
+            background: url('assets/icons/down-arrow.svg') ;
+        }
+        
+    }
+    &__item:hover{
+        border-bottom: 3px solid $yellow;
+
+    }
+
+    &__item:hover > div{
+        background: url('assets/icons/bottom-arrow-yellow.svg');
+    }
+
+}

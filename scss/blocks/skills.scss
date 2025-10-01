@@ -1,0 +1,88 @@
+.skills{
+    margin-top: 95px;
+    background-color: $gray;
+    width: 100%;
+} 
+
+.skills-required{
+    position: relative;
+    padding-top: 61px;
+    padding-bottom: 284px;
+    padding-left: 10px;
+
+    &::after{
+        content: '';
+        position: absolute;
+        width: 551px;
+        height: 378px;
+        background: url('/assets/img/robot.svg') no-repeat;
+        left: -90px;
+        bottom: 60px;
+    }
+
+    &::before{
+        content: '';
+        position: absolute;
+        width: 551px;
+        height: 378px;
+        background: url('/assets/img/book.svg') no-repeat;
+        left: 720px;
+        bottom: 190px;
+    }
+    
+    h2{
+        position: relative;
+        @include text(700, 40px, $white);
+        margin-bottom: 64px;
+
+        &::after{
+            content: '';
+            position: absolute;
+            width: 94px;
+            height: 22px;
+            background: url('/assets/patterns/zigrag2.svg') no-repeat;
+            left: -120px;
+            bottom: 50px;
+        }
+
+        &::before{
+            content: '';
+            position: absolute;
+            width: 94px;
+            height: 22px;
+            background: url('/assets/patterns/zigzag3.svg') no-repeat;
+            left: 790px;
+            bottom: -30px;
+        }
+    }
+
+    &__item-box{
+        margin-left: 83px;
+    }
+
+    &__item{
+        display: flex;
+        margin-bottom: 53px;
+        width: 903px;
+
+        &::after{
+                content: '';
+                position: absolute;
+                width: 551px;
+                height: 378px;
+                background: url('/assets/img/comp.svg') no-repeat;
+                right: -300px;
+                top: 50px; 
+        }
+
+        img{
+            margin-right: 24px;
+        }
+        p{
+            position: relative;
+            @include text(500, 20px, $white);
+            padding-top: 10px;
+
+        }
+    }
+}

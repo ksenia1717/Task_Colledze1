@@ -1,0 +1,94 @@
+.pseudo{
+    width: 10px;
+    height: 1px;
+    position: relative;
+    &::after{
+        content: '';
+        position: absolute;
+        width: 542px;
+        height: 434px;
+        background: url('/assets/img/fourdImg.svg') no-repeat;
+        left: -500px;
+        bottom: -500px;
+    }
+}
+.schedule{
+display: flex;
+justify-content: end;
+position: relative;
+} 
+
+.timetable{
+    position: relative;
+    width: 610px;
+    height:auto;
+
+
+    h2{
+        position: relative;
+        @include text(700, 36px, $white);
+        margin-bottom: 40px;
+        margin-top: 177px;
+        padding-left: 91px;
+
+        &::after{
+            content: '';
+            position: absolute;
+            width: 542px;
+            height: 434px;
+            background: url('/assets/img/clock.svg') no-repeat;
+            left: 70px;
+            bottom: -310px;
+        }
+    }
+
+    &__item{
+        position: relative;
+        display: flex;
+        box-sizing: border-box;
+        justify-content: space-between;
+        background-color: $gray;
+        height: 75px;
+        padding: 0 74px;
+        padding-top: 20px;
+        border-bottom: 4px solid $background-dark-gray;
+
+        transition: border 0.1s;
+
+        p{
+           @include text(700, 24px, $white);
+           pointer-events: none;
+            
+        }
+
+        img{
+            margin-top: 10px;
+            width: 35.5px;
+            height: 19px;
+            pointer-events: none;
+        }
+    }
+
+    &__item:hover {
+        border: 2px solid $white;
+    }
+
+    &__drop-schedule{
+        background-color: $gray;
+        @include text(500, 18px, $white);
+        padding: 20px;
+        margin-bottom: 24px;
+    }
+}
+
+
+.btn-participation--gray{
+    margin-top: 79px;
+    margin-bottom: 79px;
+    p{
+        color: $white;
+    }
+    &::after{
+        background-color: $gray;
+    }
+}
